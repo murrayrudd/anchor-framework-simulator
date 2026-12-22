@@ -1,6 +1,6 @@
 # Institutional Anchor Framework
 
-Python reproduction and extension code for the "Keeping the future visible: institutional anchors and time preference in ecosystem service valuation" working paper from Rudd (2026).
+Python reproduction and extension code for the working paper [*Keeping the future visible: institutional anchors and time preference in ecosystem service valuation*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6648500) by Rudd (2026).
 
 ## Overview
 
@@ -48,7 +48,7 @@ anchor-framework-simulator/
 
 This repository implements the framework described in:
 
-- **Rudd, M.A. (2026).** Keeping the future visible: institutional anchors and time preference in ecosystem service valuation. *SSRN preprint*. *[URL to follow]*
+- **Rudd, M.A. (2026).** Keeping the future visible: institutional anchors and time preference in ecosystem service valuation. *SSRN preprint*. [10.2139/ssrn.6648500](https://doi.org/10.2139/ssrn.6648500)
 
 Building on:
 
@@ -64,7 +64,8 @@ If you use this code in research or publications, please cite the underlying pap
   title   = {Keeping the future visible: institutional anchors and time preference in ecosystem service valuation},
   journal = {SSRN preprint},
   year    = {2026},
-  note    = {URL to follow}
+  doi     = {10.2139/ssrn.6648500},
+  url     = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6648500}
 }
 ```
 

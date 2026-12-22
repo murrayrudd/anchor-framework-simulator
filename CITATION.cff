@@ -19,4 +19,5 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0001-9533-5070"
   journal: "SSRN preprint"
   year: 2026
-  # url: "[URL to follow once the preprint is posted]"
+  doi: "10.2139/ssrn.6648500"
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6648500"
